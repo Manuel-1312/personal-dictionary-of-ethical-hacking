@@ -1,4 +1,10 @@
-# Templates de Reportes
+```
+TEMPLATES(7)              Manuel-1312 field notes               TEMPLATES(7)
+
+templates - plantillas base de reporte con variables
+```
+
+# Templates de reportes
 
 Este directorio almacena las plantillas base que uso para generar reportes rápidos sin volver a escribir de cero. Cada archivo incluye variables (`$HALLAZGOS`, `$IMPACTO`, `$REMEDIACION`) y una breve guía sobre cuándo usarlo.
 
@@ -19,3 +25,5 @@ Copia la plantilla, rellena los campos, ejecuta el script `automation/reporting/
 ## Recomendaciones personales
 - Mantén las plantillas versionadas en Git y anota qué variable es obligatoria.
 - Documenta en `templates/notes.md` qué datos necesitas para cada template.
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · notas de estudio, no un producto</sub>

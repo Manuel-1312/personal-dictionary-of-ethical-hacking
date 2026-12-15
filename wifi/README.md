@@ -1,4 +1,10 @@
-# WiFi Lab
+```
+WIFI(7)                   Manuel-1312 field notes                    WIFI(7)
+
+wifi - auditorías inalámbricas en laboratorio
+```
+
+# WiFi lab
 
 Aquí guardo todo lo que uso para auditorías inalámbricas legales.
 En mi estación principal (WSL conectada a una Alpha AWUS036ACH y un TP-Link
@@ -12,9 +18,7 @@ con drivers nuevos) siempre empiezo así:
  con fecha. Después uso `Wireshark` para exportar los beacons más
  interesantes.
 
-> [!NOTE]
-> Este directorio tiene tres pilares fundamentales para organizar
-> tu trabajo de auditoría WiFi.
+El directorio se organiza en tres bloques:
 
 - **Equipos**: tarjetas monitor-mode, antenas direccionales,
  adaptadores USB. Siempre anoto modelos y qué firmware estaba activo.
@@ -66,3 +70,5 @@ compañero pueda replicar tu práctica paso a paso.
 ---
 
 *Volver al [índice principal](../README.md)*
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · solo laboratorio autorizado</sub>

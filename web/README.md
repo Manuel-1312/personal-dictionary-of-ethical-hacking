@@ -1,4 +1,10 @@
-# Web Security Lab
+```
+WEB(7)                    Manuel-1312 field notes                     WEB(7)
+
+web - proxies, escáneres y aplicaciones vulnerables
+```
+
+# Web security lab
 
 Este directorio es mi biblioteca de proxies, escáneres y aplicaciones
 vulnerables. Cuando preparo una auditoría en mi máquina (Kali en WSL +
@@ -69,3 +75,5 @@ copiando fechas, comandos y archivos de salida.
 ---
 
 *Volver al [índice principal](../README.md)*
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · solo laboratorio autorizado</sub>

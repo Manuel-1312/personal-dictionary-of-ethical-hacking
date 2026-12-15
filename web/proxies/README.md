@@ -1,4 +1,10 @@
-# Proxies Web
+```
+WEB-PROXIES(7)            Manuel-1312 field notes             WEB-PROXIES(7)
+
+web-proxies - configuración de proxies interceptores
+```
+
+# Proxies web
 
 Utiliza esta carpeta para instrucciones de configuración de proxies interceptores, extensiones o scripts auxiliares. Incluye notas sobre certificados propios (CA), autop-run scripts y cómo capturas requests/responses.
 
@@ -13,3 +19,5 @@ Utiliza esta carpeta para instrucciones de configuración de proxies interceptor
 ## Recomendaciones personales
 - Guarda tu CA en `web/proxies/ca/` y documenta la caducidad para evitar warnings.
 - Exporta los flows (Burp `.burp`, ZAP `.session`) al final de cada auditoría.
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · solo laboratorio autorizado</sub>

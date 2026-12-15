@@ -1,4 +1,10 @@
-# Aplicaciones Web Vulnerables
+```
+WEB-APPS(7)               Manuel-1312 field notes                WEB-APPS(7)
+
+web-apps - aplicaciones vulnerables para practicar
+```
+
+# Aplicaciones web vulnerables
 
 Esta carpeta contiene notas sobre aplicaciones que usas para practicar (Juice Shop, DVWA, WebGoat, OWASP Mutillidae). Añade scripts de despliegue, versiones y cómo restauras el estado antes/depués de cada sesión.
 
@@ -14,3 +20,5 @@ Esta carpeta contiene notas sobre aplicaciones que usas para practicar (Juice Sh
 ## Recomendaciones personales
 - Mantén un archivo `web/apps/state.md` con la versión y lecciones pendientes.
 - Anota los comandos de despliegue (`docker run`, `npm start`) para que otros puedan recrear el entorno exacto.
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · solo laboratorio autorizado</sub>

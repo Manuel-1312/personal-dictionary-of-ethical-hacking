@@ -1,12 +1,12 @@
 # Roadmap de utilidades Python
 
-Esta hoja de ruta recoge ideas de scripts que encajan bien con la biblioteca. La idea no es meter herramientas por meter, sino ampliar `python/` con piezas pequeñas, útiles y fáciles de mantener. Cada propuesta está pensada para complementar otras áreas del repo como `network_scan/`, `web/`, `defense/`, `forensics/` y `exploitation/`.
+Esta hoja de ruta recoge ideas de scripts que encajan bien con la biblioteca. El criterio: ampliar `python/` con piezas pequeñas y fáciles de mantener, no meter herramientas por meter. Cada propuesta está pensada para complementar otras áreas del repo como `network_scan/`, `web/`, `defense/`, `forensics/` y `exploitation/`.
 
 La carpeta `python/` ya está organizada por subcategorías (`parsers/`, `web/`, `forensics/`) para que este crecimiento sea ordenado desde el principio.
 
 ## 10 utilidades candidatas
 
-### 1. `nmap_xml_to_markdown.py`
+### `nmap_xml_to_markdown.py`
 **Qué haría**
 - Convertiría resultados XML de Nmap en un informe Markdown limpio, legible y reutilizable.
 
@@ -19,7 +19,7 @@ La carpeta `python/` ya está organizada por subcategorías (`parsers/`, `web/`,
 - `automation/reporting/`
 
 ---
-### 2. `masscan_to_csv.py`
+### `masscan_to_csv.py`
 **Qué haría**
 - Normalizaría salidas de Masscan o GNMAP a un CSV ordenado por host, puerto y servicio.
 
@@ -32,7 +32,7 @@ La carpeta `python/` ya está organizada por subcategorías (`parsers/`, `web/`,
 - `python/`
 
 ---
-### 3. `web_screenshot_manifest.py`
+### `web_screenshot_manifest.py`
 **Qué haría**
 - Tomaría una lista de URLs y generaría un manifiesto de capturas, títulos, códigos de estado y notas rápidas.
 
@@ -45,7 +45,7 @@ La carpeta `python/` ya está organizada por subcategorías (`parsers/`, `web/`,
 - `exploitation/web_exploitation/`
 
 ---
-### 4. `subdomain_diff.py`
+### `subdomain_diff.py`
 **Qué haría**
 - Compararía dos listas de subdominios y marcaría qué apareció, qué desapareció y qué se mantiene.
 
@@ -58,7 +58,7 @@ La carpeta `python/` ya está organizada por subcategorías (`parsers/`, `web/`,
 - `osint/`
 
 ---
-### 5. `dir_bruteforce_report.py`
+### `dir_bruteforce_report.py`
 **Qué haría**
 - Convertiría salidas de `ffuf` o `dirsearch` en un resumen claro con rutas relevantes, códigos y observaciones.
 
@@ -71,7 +71,7 @@ La carpeta `python/` ya está organizada por subcategorías (`parsers/`, `web/`,
 - `exploitation/web_exploitation/`
 
 ---
-### 6. `ioc_enricher.py`
+### `ioc_enricher.py`
 **Qué haría**
 - Tomaría IOCs ya extraídos y los clasificaría mejor: tipo, contexto, frecuencia, origen o formato.
 
@@ -85,7 +85,7 @@ La carpeta `python/` ya está organizada por subcategorías (`parsers/`, `web/`,
 - `python/`
 
 ---
-### 7. `pcap_summary.py`
+### `pcap_summary.py`
 **Qué haría**
 - Sacaría un resumen rápido de un PCAP: IPs, puertos, protocolos, top talkers y ventana temporal.
 
@@ -99,7 +99,7 @@ La carpeta `python/` ya está organizada por subcategorías (`parsers/`, `web/`,
 - `network_scan/`
 
 ---
-### 8. `ad_notes_builder.py`
+### `ad_notes_builder.py`
 **Qué haría**
 - Convertiría hallazgos de Active Directory en una nota Markdown estructurada con host, usuario, permisos, rutas y mitigación.
 
@@ -111,7 +111,7 @@ La carpeta `python/` ya está organizada por subcategorías (`parsers/`, `web/`,
 - `exploitation/active_directory/`
 
 ---
-### 9. `evidence_indexer.py`
+### `evidence_indexer.py`
 **Qué haría**
 - Recorrería una carpeta de evidencias y generaría un índice con hashes, tamaños, fechas y rutas.
 
@@ -125,7 +125,7 @@ La carpeta `python/` ya está organizada por subcategorías (`parsers/`, `web/`,
 - `python/`
 
 ---
-### 10. `markdown_case_bundler.py`
+### `markdown_case_bundler.py`
 **Qué haría**
 - Uniría varias notas Markdown (`hallazgo`, `evidencia`, `timeline`, `mitigación`) en un informe final.
 
@@ -139,8 +139,8 @@ La carpeta `python/` ya está organizada por subcategorías (`parsers/`, `web/`,
 - `python/`
 
 ---
-## Mi recomendación honesta
-Si quieres crecer con cabeza, yo empezaría por estos cinco:
+## Por dónde empezar
+Los cinco con más retorno:
 
 1. `nmap_xml_to_markdown.py` ya implementado en `python/reporting/`
 2. `subdomain_diff.py` ya implementado en `python/recon/`
@@ -164,7 +164,7 @@ Para cada script nuevo, yo miraría:
 - si puede mantenerse sin volverse un monstruo
 - si conecta bien con otras carpetas del repo
 
-Si luego quieres, podemos convertir esta hoja de ruta en una tanda de implementación por fases:
+Posible implementación por fases:
 - **Fase 1:** reporting + inventario
 - **Fase 2:** recon + web
 - **Fase 3:** forense + evidencias

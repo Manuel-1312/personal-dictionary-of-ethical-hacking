@@ -1,4 +1,10 @@
-# Forense de Memoria
+```
+FORENSICS-MEMORY(7)       Manuel-1312 field notes        FORENSICS-MEMORY(7)
+
+forensics-memory - captura y análisis de memoria
+```
+
+# Forense de memoria
 
 Aquí describo cada captura en caliente o en frío: qué herramienta usé (LiME, DumpIt, FTK Imager), qué sistema estaba corriendo y cuánto tardé.
 
@@ -21,3 +27,5 @@ Anexo los análisis (`volatility3 -f mem.dmp malfind`) en `forensics/memory/anal
 ## Recomendaciones personales
 - Guarda los hash en `reports/forensics/memory-hashes.txt`.
 - Documenta cuál fue el incidente o alerta que motivó la captura en `forensics/memory/cases/`.
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · notas de estudio, no un producto</sub>

@@ -1,3 +1,9 @@
+```
+OSINT(7)                  Manuel-1312 field notes                   OSINT(7)
+
+osint - recursos y políticas para fuentes abiertas
+```
+
 # OSINT
 
 Esta carpeta reúne los recursos y políticas que sigo cuando hago
@@ -44,3 +50,5 @@ recabando solo datos públicos y respetando la privacidad?
 ---
 
 *Volver al [índice principal](../README.md)*
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · solo laboratorio autorizado</sub>

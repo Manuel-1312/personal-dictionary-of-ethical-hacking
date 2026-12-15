@@ -1,3 +1,9 @@
+```
+RECON(7)                  Manuel-1312 field notes                   RECON(7)
+
+recon - reconocimiento pasivo y activo
+```
+
 # Reconocimiento
 
 Mis ejercicios de recon van documentados aquí. Para cada objetivo
@@ -52,3 +58,5 @@ consulté.
 ---
 
 *Volver al [índice principal](../README.md)*
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · solo laboratorio autorizado</sub>

@@ -1,4 +1,10 @@
-# OSINT - Infraestructura
+```
+OSINT-INFRASTRUCTURE(7)   Manuel-1312 field notes    OSINT-INFRASTRUCTURE(7)
+
+osint-infrastructure - infraestructura pública: IPs, whois, certificados
+```
+
+# OSINT: infraestructura
 
 Documenta los descubrimientos sobre infraestructura pública: qué IPs están expuestas, qué proveedores aparecen en los Whois, qué certificados TLS se renovaron.
 
@@ -21,3 +27,5 @@ Si identificas cambios (por ejemplo, un nuevo certificado o un host moviéndose 
 ## Recomendaciones personales
 - Adjunta la fuente y fecha para cada dato (Shodan, crt.sh, etc.).
 - Si detectas un cambio de proveedor, guarda whois y nota el contacto para futuras referencias.
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · solo laboratorio autorizado</sub>

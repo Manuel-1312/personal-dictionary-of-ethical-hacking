@@ -1,4 +1,10 @@
-# Evasión Controlada
+```
+EVASION(7)                Manuel-1312 field notes                 EVASION(7)
+
+evasion - técnicas de evasión controlada y cómo se detectan
+```
+
+# Evasión controlada
 
 Documenta técnicas y frameworks que exploras para comprender cómo se detectan ciertas acciones.
 Siempre registra qué detección evitas y cómo restauras los controles.
@@ -38,3 +44,5 @@ Siempre registra qué detección evitas y cómo restauras los controles.
 ---
 
 *Volver al [índice principal](../README.md)*
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · solo laboratorio autorizado</sub>

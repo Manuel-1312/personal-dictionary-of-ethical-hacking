@@ -1,3 +1,9 @@
+```
+AUTOMATION-REPORTING(7)   Manuel-1312 field notes    AUTOMATION-REPORTING(7)
+
+automation-reporting - de hallazgos de laboratorio a informes
+```
+
 # Reporting
 
 Aquí guardo plantillas, scripts y dashboards que transforman los hallazgos del laboratorio en informes comprensibles. Cada vez que corro un script (`./automation/reporting/render.sh`) exporta un HTML/PDF, y ese artefacto queda en `automation/reporting/results/`.
@@ -19,3 +25,5 @@ Cuando preparo un reporte final, incluyo tablas de resumen con `Impacto`, `Sever
 ## Recomendaciones personales
 - Guarda los resultados (PDF, HTML) junto a un pequeño resumen con las conclusiones.
 - Si un reporte falla en render: verifica la plantilla y los datos (checa `automation/reporting/templates/variables.md`).
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · notas de estudio, no un producto</sub>

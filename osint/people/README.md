@@ -1,4 +1,10 @@
-# OSINT - Personas
+```
+OSINT-PEOPLE(7)           Manuel-1312 field notes            OSINT-PEOPLE(7)
+
+osint-people - perfiles públicos, rastreados de forma ética
+```
+
+# OSINT: personas
 
 Aquí dejo archivos que explican cómo rastreo perfiles públicos de manera ética: las fuentes consultadas, los términos de uso y qué datos sí puedo guardar.
 
@@ -20,3 +26,5 @@ Si ves un perfil en `osint/people/` y decides archivarlo, deja un comentario dic
 ## Recomendaciones personales
 - Documenta qué términos de uso aplicaste y agrega la fecha de consulta.
 - Mantén un registro de consentimientos o aprobaciones internas cuando lo requiera la política.
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · solo laboratorio autorizado</sub>

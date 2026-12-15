@@ -1,4 +1,10 @@
-# Forense Digital
+```
+FORENSICS(7)              Manuel-1312 field notes               FORENSICS(7)
+
+forensics - análisis de discos, memoria y tráfico
+```
+
+# Forense digital
 
 Esta carpeta guarda cada imagen y script que uso cuando analizo discos, memorias o tráfico.
 Para cada artefacto anoto:
@@ -41,3 +47,5 @@ comandos y notas sobre cada ejecución. Siempre preservo la cadena de custodia e
 ---
 
 *Volver al [índice principal](../README.md)*
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · notas de estudio, no un producto</sub>

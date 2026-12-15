@@ -1,30 +1,15 @@
-# Fun Scripts
+```
+FUN-SCRIPTS(7)            Manuel-1312 field notes             FUN-SCRIPTS(7)
+
+fun-scripts - scripts pequeños con humor o estética terminal
+```
+
+# Fun scripts
 
 No todo en un laboratorio tiene que oler a informe, IOC y café recalentado.
 
-Esta carpeta existe para eso: para meter scripts pequeños, simpáticos y con un punto juguetón
-que hagan el repo más humano sin convertirlo en un circo . Algunos sirven para demos, otros para practicar,
-otros para echarte una risa, y alguno incluso termina siendo más útil de lo que parecía al principio.
-
-> [!NOTE]
-> La idea de `fun-scripts/` no es competir con la parte seria del proyecto, sino **darle aire**.
-> Porque sí: documentar bien está genial, pero también mola tener:
->
-> - Un banner ASCII para abrir una sesión
-> - Un nombre absurdo para un lab
-> - Logs falsos para probar parsers
-> - Una terminal haciendo ruido bonito porque te apetece
-
----
-
-## Qué encontrarás aquí
-
-Una mezcla de scripts:
-
-- Cortos
-- Fáciles de ejecutar
-- Con algo de humor o estética terminal
-- Y, en varios casos, sorprendentemente útiles para demos o entrenamiento
+Scripts cortos, fáciles de ejecutar y con algo de humor o estética terminal. Algunos sirven para demos,
+otros para practicar (logs falsos para probar parsers, por ejemplo) y alguno acaba siendo más útil de lo previsto.
 
 ---
 
@@ -54,16 +39,15 @@ Una mezcla de scripts:
 
 ---
 
-## Cuándo tiene sentido usar esta carpeta
+## Cuándo usarla
 
-- Cuando quieras preparar una demo con un poco más de gracia
-- Cuando necesites datos falsos para probar un parser o un flujo
-- Cuando te apetezca darle personalidad a una nota o una sesión
-- Cuando quieras recordar que aprender también puede ser divertido
+- Para preparar una demo con un poco más de gracia.
+- Para generar datos falsos con los que probar un parser o un flujo.
+- Para darle personalidad a una nota o una sesión.
 
 ---
 
-## Regla de oro
+## Regla
 
 Si un script de aquí deja de ser una chorrada simpática y se convierte en herramienta real,
 probablemente ya no pertenece a `fun-scripts/`.
@@ -74,11 +58,10 @@ En ese caso, mejor moverlo a `python/` o a la categoría que toque.
 ## Recomendaciones
 
 > [!TIP]
-> - Mantén esta carpeta ligera, curiosa y con sentido del humor.
+> - Mantén esta carpeta ligera.
 > - Evita que se convierta en un cajón de scripts malos "porque total, es la carpeta divertida".
 > - Si un script genera salidas reutilizables, más adelante puedes guardar ejemplos en `examples/`.
 
-En resumen: esta carpeta está para que el repo respire un poco.
-Y eso, honestamente, también es buena ingeniería.
-
 *Volver al [índice principal](../README.md)*
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · notas de estudio, no un producto</sub>

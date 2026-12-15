@@ -1,4 +1,10 @@
-# Forense de Disco
+```
+FORENSICS-DISK(7)         Manuel-1312 field notes          FORENSICS-DISK(7)
+
+forensics-disk - captura y análisis de imágenes de disco
+```
+
+# Forense de disco
 
 Cada vez que capturo un disco con `dd`, `dc3dd` o `FTK Imager` dejo constancia:
 - Máquina objetivo (ej. `lab-win10`, `lab-server`), versión de OS y hora.
@@ -19,3 +25,5 @@ También describo cómo monto la imagen (`mount -o ro,loop=0 images/drive.img /m
 ## Recomendaciones personales
 - Guarda las imágenes en `forensics/disk/images/` y los hashes en `reports/forensics/`.
 - Si la imagen corresponde a un incidente, enlaza el caso (`CASE-YYYY-MM-DD.md`).
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · notas de estudio, no un producto</sub>

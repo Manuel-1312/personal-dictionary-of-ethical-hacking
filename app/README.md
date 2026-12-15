@@ -1,7 +1,12 @@
-# Hacking Toolbox App
+```
+APP(1)                    Manuel-1312 field tools                     APP(1)
 
-Esta carpeta contiene el launcher de escritorio para el repositorio. La idea no es
-reemplazar el repo, sino usarlo como **backend**:
+app - launcher de escritorio (Tkinter) para los scripts del repositorio
+```
+
+# Hacking Toolbox app
+
+Launcher de escritorio para el repositorio. Usa el propio repo como **backend**:
 
 - Lee categorías y scripts desde `toolkit.md`
 - Muestra descripción y comando de ejemplo
@@ -32,9 +37,7 @@ Convertir la biblioteca en una aplicación `.exe` sin romper la estructura del p
 
 ---
 
-## Qué está mejor ahora
-
-La interfaz ya no se siente tan de prototipo:
+## Interfaz
 
 - Layout en paneles más claro
 - Cabecera y textos de contexto
@@ -62,3 +65,5 @@ La interfaz ya no se siente tan de prototipo:
 ---
 
 *Volver al [índice principal](../README.md)*
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · notas de estudio, no un producto</sub>

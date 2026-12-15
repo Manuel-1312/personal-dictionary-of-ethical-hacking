@@ -1,4 +1,10 @@
-# Defensa y Monitorización
+```
+DEFENSE(7)                Manuel-1312 field notes                 DEFENSE(7)
+
+defense - sensores, hunting y respuesta a incidentes en laboratorio
+```
+
+# Defensa y monitorización
 
 Esta carpeta es mi cuaderno de operaciones defensivas: sensores
 desplegados, dashboards que reviso y playbooks que pruebo cuando el
@@ -58,3 +64,5 @@ Dentro hay dos líneas claras:
 ---
 
 *Volver al [índice principal](../README.md)*
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · notas de estudio, no un producto</sub>

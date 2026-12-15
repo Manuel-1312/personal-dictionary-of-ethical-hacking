@@ -95,9 +95,6 @@ helpers.
  - `requirements-optional.txt` → helpers menos universales
 
 ## Regla simple para crecer con orden
-Antes de añadir una dependencia nueva, pregúntate:
-1. ¿Resuelve un problema real o solo ahorra unas líneas?
-2. ¿La dependencia complica instalar el repo en WSL/Windows/Kali?
-3. ¿Ese helper puede vivir con librería estándar y seguir siendo útil?
-
-Si la respuesta es que añade bastante valor, se mete. Si no, mejor mantener la librería ligera.
+Una dependencia nueva entra solo si resuelve un problema real (no si solo ahorra unas líneas),
+no complica instalar el repo en WSL/Windows/Kali y el helper no puede seguir siendo útil con la librería estándar.
+Si no cumple eso, mejor mantener la librería ligera.

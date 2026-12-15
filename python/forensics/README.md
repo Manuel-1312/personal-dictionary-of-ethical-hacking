@@ -1,4 +1,10 @@
-# Python Forensics Helpers
+```
+PYTHON-FORENSICS(7)       Manuel-1312 field notes        PYTHON-FORENSICS(7)
+
+python-forensics - artefactos, evidencias e IOCs
+```
+
+# Python: forensics helpers
 
 Esta subcarpeta reúne utilidades relacionadas con artefactos, evidencias e IOCs. Son scripts pensados para ayudar en triage rápido, cadena de custodia ligera y análisis preliminar.
 
@@ -13,3 +19,5 @@ Esta subcarpeta reúne utilidades relacionadas con artefactos, evidencias e IOCs
 ## Recomendaciones
 - Si añades nuevos helpers aquí, intenta que generen salidas reutilizables (CSV/Markdown/JSON) y fáciles de enlazar desde `forensics/` o `exploitation/notes/`.
 - Cuando un script dependa de herramientas externas (como `tshark`), déjalo claro en la documentación y en el ejemplo de uso.
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · notas de estudio, no un producto</sub>

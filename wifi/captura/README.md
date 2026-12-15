@@ -1,3 +1,9 @@
+```
+WIFI-CAPTURA(7)           Manuel-1312 field notes            WIFI-CAPTURA(7)
+
+wifi-captura - sesiones de captura: canal, adaptador y archivos
+```
+
 # Captura WiFi
 
 Documenta cada sesión de captura: qué canal monitorizas, qué adaptador usas y qué archivos `.cap` o `.pcap` generas. Mantén control de las antenas y el alcance, y siempre borra capturas sensibles cuando terminas.
@@ -15,3 +21,5 @@ Usa `toolkit.md` para listar herramientas y filtros, y guarda ejemplos de comand
 ## Recomendaciones personales
 - Guarda las capturas en carpetas fechadas y documenta la antena usada.
 - Limpia los archivos temporales (`rm captures/tmp-*`) antes de cerrar la sesión.
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · solo laboratorio autorizado</sub>

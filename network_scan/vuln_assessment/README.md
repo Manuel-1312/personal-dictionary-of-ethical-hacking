@@ -1,4 +1,10 @@
-# Evaluación de Vulnerabilidades
+```
+VULN_ASSESSMENT(7)        Manuel-1312 field notes         VULN_ASSESSMENT(7)
+
+vuln_assessment - validación de hallazgos de vulnerabilidades
+```
+
+# Evaluación de vulnerabilidades
 
 Aquí dejo todo el proceso de validación: qué herramientas de escaneo profundo utilicé, qué resultados comparé y qué scripts ejecuté para verificar si un hallazgo era válido.
 
@@ -23,3 +29,5 @@ Si un resultado parece falso positivo, lo añado a `reports/network/falsos.csv` 
 - Guarda los XML/HTML en `reports/network/<fecha>/` y crea una pequeña entrada en `reports/network/index.md` con un resumen.
 - Si un CVE aparece repetido, compara la versión del software vs. la base de datos local, a veces el hallazgo se debe a un banner falso.
 - Automatiza la firma de hallazgos con `scripts/network/build-ticket.sh` para actualizar `reports/network/cves.md`.
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · solo laboratorio autorizado</sub>

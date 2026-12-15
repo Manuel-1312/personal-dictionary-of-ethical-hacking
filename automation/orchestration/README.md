@@ -1,3 +1,9 @@
+```
+ORCHESTRATION(7)          Manuel-1312 field notes           ORCHESTRATION(7)
+
+automation-orchestration - playbooks y scripts que levantan y limpian el laboratorio
+```
+
 # Orquestación
 
 Esta carpeta guarda los playbooks y scripts que coordinan mis laboratorios: desde levantar `kali-base` hasta ejecutar `nmap`/`zap` y limpiar los snapshots.
@@ -19,3 +25,5 @@ Cada vez que lanzo un playbook hago un `runlog` (por ejemplo `orchestration/logs
 ## Recomendaciones personales
 - Documenta en el mismo playbook qué variables dinámicas esperas (por ejemplo `target_host`).
 - Guarda los runlogs y vincúlalos desde el README para facilidad de replicación.
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · notas de estudio, no un producto</sub>

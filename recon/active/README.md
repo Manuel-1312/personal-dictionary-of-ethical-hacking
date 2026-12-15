@@ -1,4 +1,10 @@
-# Reconocimiento Activo
+```
+RECON-ACTIVE(7)           Manuel-1312 field notes            RECON-ACTIVE(7)
+
+recon-active - herramientas que interactúan con el objetivo
+```
+
+# Reconocimiento activo
 
 Aquí se documentan herramientas que interaccionan con el objetivo: escaneos, fingerprinting, enumeración de servicios. Usa este espacio para guardar scripts, salidas de nmap y tiempos de escaneo.
 
@@ -13,3 +19,5 @@ Aquí se documentan herramientas que interaccionan con el objetivo: escaneos, fi
 ## Recomendaciones personales
 - Guarda salidas `nmap` en `recon/active/reports/` para trazabilidad.
 - Documenta los tiempos de escaneo y la ventana en que se hicieron (para evitar repetición intensa).
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · solo laboratorio autorizado</sub>

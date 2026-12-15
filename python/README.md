@@ -1,7 +1,12 @@
-# Python Tools
+```
+PYTHON(7)                 Manuel-1312 field notes                  PYTHON(7)
 
-Esta carpeta ya no funciona como un cajón de scripts sueltos: ahora está organizada
-por subcategorías para que la librería pueda crecer sin perder claridad.
+python - utilidades Python organizadas por subcategoría
+```
+
+# Python tools
+
+Scripts Python organizados por subcategorías para que la librería pueda crecer sin perder claridad.
 
 > [!NOTE]
 > Cada subcarpeta agrupa scripts por dominio. Consulta `toolkit.md` para ver ejemplos
@@ -88,9 +93,10 @@ python python/ad/ad_notes_builder.py --host dc01 --user analyst --domain lab.loc
 Los ejemplos del toolkit (`python/toolkit.md`) muestran líneas exactas para integrarlos en tu repo sin improvisar demasiado.
 
 > [!TIP]
-> Si quieres ampliar la carpeta con nuevas utilidades, revisa también `python/ROADMAP.md`:
-> ahí tienes una selección razonada de scripts candidatos para futuras tandas.
+> Para nuevas utilidades, `python/ROADMAP.md` tiene una selección razonada de scripts candidatos.
 
 ---
 
 *Volver al [índice principal](../README.md)*
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · notas de estudio, no un producto</sub>

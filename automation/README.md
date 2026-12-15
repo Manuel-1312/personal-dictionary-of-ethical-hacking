@@ -1,4 +1,10 @@
-# Automatización y Orquestación
+```
+AUTOMATION(7)             Manuel-1312 field notes              AUTOMATION(7)
+
+automation - orquestación de laboratorios, snapshots y reporting
+```
+
+# Automatización y orquestación
 
 Aquí guardo los scripts que me permiten reproducir un laboratorio: desde levantar VMs
 hasta lanzar escaneos y ensamblar reportes. Cada vez que lanzo un playbook
@@ -39,3 +45,5 @@ hasta lanzar escaneos y ensamblar reportes. Cada vez que lanzo un playbook
 ---
 
 *Volver al [índice principal](../README.md)*
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · notas de estudio, no un producto</sub>

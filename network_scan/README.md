@@ -1,4 +1,10 @@
-# Network Scan Lab
+```
+NETWORK_SCAN(7)           Manuel-1312 field notes            NETWORK_SCAN(7)
+
+network_scan - escaneos de red dentro del laboratorio
+```
+
+# Network scan lab
 
 Aquí registro mis escaneos de red dentro del laboratorio. Cada vez
 que levanto una topología (subredes VLAN 10/20, routers virtuales,
@@ -60,3 +66,5 @@ Mi flujo es este:
 ---
 
 *Volver al [índice principal](../README.md)*
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · solo laboratorio autorizado</sub>
