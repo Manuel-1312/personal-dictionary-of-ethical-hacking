@@ -1,4 +1,4 @@
-# Toolkit - Personas
+# Toolkit: Personas
 
 Herramientas que usas para recolectar información de perfiles públicos y mantener el respeto por la privacidad.
 
@@ -10,7 +10,7 @@ Herramientas que usas para recolectar información de perfiles públicos y mante
 - **Recomendaciones:** buenas prácticas de privacidad y documentación.
 - **Cuándo usar / cuándo no:** solo información pública; nunca almacenes datos privados o credenciales.
 
-## 1. Herramientas para perfiles y personas
+## Herramientas para perfiles y personas
 
 ### Maltego CE
 - **Enlace:** https://www.maltego.com/
@@ -66,7 +66,7 @@ Herramientas que usas para recolectar información de perfiles públicos y mante
 - **Cuándo usarlo:** Para recopilar correos corporativos y nombres de empleados en la fase de reconocimiento pasivo.
 - **Cuándo no:** Para investigaciones personales fuera del alcance autorizado o sin propósito de seguridad claro.
 
-## 2. Flujos y documentación
+## Flujos y documentación
 - Documenta siempre el propósito ético de la investigación antes de iniciar la recolección.
 - Guarda resultados en `osint/people/results/<herramienta>-<fecha>/` con la fuente y fecha de cada dato.
 - Revisa los hallazgos para asegurarte de que no incluyes información privada fuera del alcance.

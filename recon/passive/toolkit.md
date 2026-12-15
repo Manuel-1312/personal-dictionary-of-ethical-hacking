@@ -1,4 +1,4 @@
-# Toolkit - Recon Pasivo
+# Toolkit: Recon pasivo
 
 Herramientas que solo consultan fuentes públicas; registra cada dato con fecha y URL.
 
@@ -10,7 +10,7 @@ Herramientas que solo consultan fuentes públicas; registra cada dato con fecha 
 - **Recomendaciones:** cómo organizar los resultados.
 - **Cuándo usar / cuándo no:** solo fuentes públicas; nunca actives consultas directas al objetivo.
 
-## 1. Fuentes públicas y OSINT pasivo
+## Fuentes públicas y OSINT pasivo
 
 ### Amass (passive)
 - **Enlace:** https://github.com/OWASP/Amass
@@ -57,7 +57,7 @@ Herramientas que solo consultan fuentes públicas; registra cada dato con fecha 
 - **Cuándo usarlo:** Siempre en la fase pasiva para complementar la enumeración de subdominios.
 - **Cuándo no:** Como única fuente; combina con Amass y theHarvester para mayor cobertura.
 
-## 2. Flujos y documentación
+## Flujos y documentación
 - Guarda cada resultado con fecha de ejecución en `recon/passive/results/<herramienta>-<fecha>.json`.
 - Anota la URL o query exacta usada para que sea reproducible.
 - Cruza subdominios de distintas fuentes para confirmar hallazgos antes de avanzar a reconocimiento activo.

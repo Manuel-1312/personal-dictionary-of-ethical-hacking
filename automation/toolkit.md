@@ -1,4 +1,4 @@
-# Toolkit - Automatización
+# Toolkit: Automatización
 
 Catálogo de herramientas y scripts que te ayudan a automatizar despliegues, pruebas y recopilación de datos dentro del laboratorio.
 
@@ -10,7 +10,7 @@ Catálogo de herramientas y scripts que te ayudan a automatizar despliegues, pru
 - **Recomendaciones:** consejos de uso.
 - **Cuándo usar / cuándo no:** límites y contexto.
 
-## 1. Orquestación e infraestructura
+## Orquestación e infraestructura
 
 ### Ansible
 - **Enlace:** https://www.ansible.com/
@@ -57,7 +57,7 @@ Catálogo de herramientas y scripts que te ayudan a automatizar despliegues, pru
 - **Cuándo usarlo:** Gestión de configuración a largo plazo de entornos de laboratorio estables.
 - **Cuándo no:** Despliegues puntuales o si ya usas Ansible; mezclar herramientas de configuración añade complejidad.
 
-## 2. Pruebas y artefactos
+## Pruebas y artefactos
 
 ### CyberChef
 - **Enlace:** https://gchq.github.io/CyberChef/

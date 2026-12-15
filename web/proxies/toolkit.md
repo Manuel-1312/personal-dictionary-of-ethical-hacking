@@ -1,4 +1,4 @@
-# Toolkit - Proxies Web
+# Toolkit: Proxies web
 
 Guarda proxies interceptores, scripts y CA propios que usas en auditorías; documenta certificados y filtros aplicados.
 
@@ -10,7 +10,7 @@ Guarda proxies interceptores, scripts y CA propios que usas en auditorías; docu
 - **Recomendaciones:** consejos de uso.
 - **Cuándo usar / cuándo no:** límites y contexto.
 
-## 1. Proxies interceptores
+## Proxies interceptores
 
 ### OWASP ZAP
 - **Enlace:** https://github.com/zaproxy/zaproxy

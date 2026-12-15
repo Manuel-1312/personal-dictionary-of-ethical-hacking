@@ -1,4 +1,4 @@
-# Toolkit - Captura WiFi
+# Toolkit: Captura WiFi
 
 Catálogo corto para cada técnica de captura en laboratorio. Incluye filtros, interfaces usadas y cómo proteges los datos.
 
@@ -10,7 +10,7 @@ Catálogo corto para cada técnica de captura en laboratorio. Incluye filtros, i
 - **Recomendaciones:** consejos de uso.
 - **Cuándo usar / cuándo no:** límites y contexto.
 
-## 1. Herramientas de captura
+## Herramientas de captura
 
 ### airodump-ng
 - **Enlace:** https://www.aircrack-ng.org/

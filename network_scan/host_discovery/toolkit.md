@@ -1,4 +1,4 @@
-# Toolkit - Host Discovery
+# Toolkit: Host discovery
 
 Enumera herramientas para mapear hosts antes de escanear puertos. Añade comandos y notas claras.
 
@@ -10,7 +10,7 @@ Enumera herramientas para mapear hosts antes de escanear puertos. Añade comando
 - **Recomendaciones:** consejos de uso.
 - **Cuándo usar / cuándo no:** límites y contexto.
 
-## 1. Herramientas de descubrimiento
+## Herramientas de descubrimiento
 
 ### arp-scan
 - **Enlace:** https://github.com/royhills/arp-scan

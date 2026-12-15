@@ -1,4 +1,4 @@
-# Toolkit - Contención
+# Toolkit: Contención
 
 Registro de acciones que aplico para aislar un incidente y preservar evidencia.
 
@@ -10,7 +10,7 @@ Registro de acciones que aplico para aislar un incidente y preservar evidencia.
 - **Recomendaciones:** cómo documentar y revertir la contención.
 - **Cuándo usar / cuándo no:** solo con autorización; documenta el revert para restaurar el servicio.
 
-## 1. Herramientas de contención
+## Herramientas de contención
 
 ### Velociraptor
 - **Enlace:** https://github.com/Velocidex/velociraptor
@@ -66,7 +66,7 @@ Registro de acciones que aplico para aislar un incidente y preservar evidencia.
 - **Cuándo usarlo:** Siempre; un playbook reduce errores humanos y asegura que no se omiten pasos críticos.
 - **Cuándo no:** No hay caso en el que no debas seguir un playbook; si no existe, créalo antes del próximo incidente.
 
-## 2. Flujos y documentación
+## Flujos y documentación
 - Documenta cada acción de contención con timestamp, herramienta usada y resultado observado.
 - Guarda el procedimiento de revert junto a cada acción; la restauración del servicio es parte del proceso.
 - Coordina con el propietario del sistema antes de aplicar contenciones que puedan interrumpir servicios.

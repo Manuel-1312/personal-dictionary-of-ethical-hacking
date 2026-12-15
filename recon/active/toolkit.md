@@ -1,4 +1,4 @@
-# Toolkit - Recon Activo
+# Toolkit: Recon activo
 
 Documenta cada herramienta que envía paquetes directamente al objetivo; anota autorización, criterios y resultados.
 
@@ -10,7 +10,7 @@ Documenta cada herramienta que envía paquetes directamente al objetivo; anota a
 - **Recomendaciones:** cómo documentar los hallazgos.
 - **Cuándo usar / cuándo no:** solo con autorización explícita; nunca en producción sin permiso.
 
-## 1. Herramientas de escaneo activo
+## Herramientas de escaneo activo
 
 ### nmap
 - **Enlace:** https://nmap.org/
@@ -66,7 +66,7 @@ Documenta cada herramienta que envía paquetes directamente al objetivo; anota a
 - **Cuándo usarlo:** Cuando dispositivos de red exponen SNMP y quieres enumerar su configuración en lab.
 - **Cuándo no:** En producción sin coordinación con el equipo de red; una community string `public` accesible es ya un hallazgo.
 
-## 2. Flujos y documentación
+## Flujos y documentación
 - Antes de ejecutar cualquier herramienta, confirma que tienes autorización escrita y anota el alcance.
 - Guarda outputs en `recon/active/results/` con nombre `<herramienta>-<fecha>-<target>.txt`.
 - Cruza los resultados de diferentes herramientas para validar hallazgos antes de documentarlos.

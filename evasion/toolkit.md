@@ -1,4 +1,4 @@
-# Toolkit - Evasión
+# Toolkit: Evasión
 
 Registra frameworks y técnicas que usas para comprender y documentar cómo se detectan acciones adversas.
 
@@ -10,7 +10,7 @@ Registra frameworks y técnicas que usas para comprender y documentar cómo se d
 - **Recomendaciones:** consejos de uso.
 - **Cuándo usar / cuándo no:** límites y contexto.
 
-## 1. Simulación y frameworks
+## Simulación y frameworks
 
 ### Veil-Framework
 - **Enlace:** https://github.com/Veil-Framework/Veil
@@ -66,7 +66,7 @@ Registra frameworks y técnicas que usas para comprender y documentar cómo se d
 - **Cuándo usarlo:** Laboratorio de análisis de evasión de AV mediante inyección en binarios legítimos.
 - **Cuándo no:** Binarios de producción o entornos sin sandbox controlado; el riesgo es elevado.
 
-## 2. Flujos y documentación relacionada
+## Flujos y documentación relacionada
 - Enlaza cada experimento con una técnica ATT&CK concreta y documenta el resultado en `evasion/notes/`.
 - Compara detecciones antes y después de cada técnica de ofuscación con sandbox local o VirusTotal.
 - Mantén un registro de qué herramientas activan alertas en tu SIEM/EDR de laboratorio.

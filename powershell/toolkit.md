@@ -1,4 +1,4 @@
-# Toolkit - PowerShell
+# Toolkit: PowerShell
 
 Colección de scripts PowerShell para inventario, análisis, reporting y utilidades de laboratorio.
 
@@ -8,7 +8,7 @@ Colección de scripts PowerShell para inventario, análisis, reporting y utilida
 - **Comando de ejemplo:** cómo lanzarlo.
 - **Notas:** dependencias o advertencias clave.
 
-## 1. system/
+## system/
 
 ### `system_report.ps1`
 - **Subcategoría:** `system/`
@@ -60,7 +60,7 @@ Colección de scripts PowerShell para inventario, análisis, reporting y utilida
 - **Descripción:** Lista grupos locales con nombre y miembros.
 - **Comando de ejemplo:** `pwsh -File powershell/system/local_groups_report.ps1 -Output reports/groups.csv`
 
-## 2. files/
+## files/
 
 ### `desktop_inventory.ps1`
 - **Subcategoría:** `files/`
@@ -107,7 +107,7 @@ Colección de scripts PowerShell para inventario, análisis, reporting y utilida
 - **Descripción:** Lista los N archivos más grandes de un directorio ordenados por tamaño.
 - **Comando de ejemplo:** `pwsh -File powershell/files/top_largest_files.ps1 -Path $HOME -Top 25`
 
-## 3. network/
+## network/
 
 ### `local_network_snapshot.ps1`
 - **Subcategoría:** `network/`
@@ -159,7 +159,7 @@ Colección de scripts PowerShell para inventario, análisis, reporting y utilida
 - **Descripción:** Exporta recursos compartidos SMB con nombre, ruta y permisos.
 - **Comando de ejemplo:** `pwsh -File powershell/network/share_report.ps1 -Output reports/shares.csv`
 
-## 4. reporting/
+## reporting/
 
 ### `markdown_table_from_csv.ps1`
 - **Subcategoría:** `reporting/`
@@ -196,7 +196,7 @@ Colección de scripts PowerShell para inventario, análisis, reporting y utilida
 - **Descripción:** Genera un resumen corto de un JSON con campos clave.
 - **Comando de ejemplo:** `pwsh -File powershell/reporting/json_summary_card.ps1 -Input reports/network.json`
 
-## 5. fun/
+## fun/
 
 ### `ascii_status_card.ps1`
 - **Subcategoría:** `fun/`
@@ -238,7 +238,7 @@ Colección de scripts PowerShell para inventario, análisis, reporting y utilida
 - **Descripción:** Muestra un mensaje de estado aleatorio con tono hacker/laboratorio.
 - **Comando de ejemplo:** `pwsh -File powershell/fun/random_status_message.ps1`
 
-## 6. Flujos y documentación
+## Flujos y documentación
 - Ejecuta siempre los scripts desde la raíz del repositorio para que las rutas relativas funcionen correctamente.
 - Guarda los outputs generados en `reports/` con nombre descriptivo y fecha.
 - Si un script requiere permisos elevados, documéntalo en el comentario de cabecera del script.

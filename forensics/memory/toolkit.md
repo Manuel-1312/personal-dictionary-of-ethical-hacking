@@ -1,4 +1,4 @@
-# Toolkit - Memoria
+# Toolkit: Memoria
 
 Documenta tus capturas y análisis de RAM; incluye versiones del sistema, scripts usados y hallazgos.
 
@@ -10,7 +10,7 @@ Documenta tus capturas y análisis de RAM; incluye versiones del sistema, script
 - **Recomendaciones:** consejos de uso.
 - **Cuándo usar / cuándo no:** límites y contexto.
 
-## 1. Herramientas de captura y análisis de memoria
+## Herramientas de captura y análisis de memoria
 
 ### LiME
 - **Enlace:** https://github.com/504ensicsLabs/LiME

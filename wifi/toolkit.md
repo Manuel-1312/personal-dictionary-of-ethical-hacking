@@ -1,4 +1,4 @@
-# Toolkit - WiFi
+# Toolkit: WiFi
 
 Libro de jugadas para auditorías inalámbricas. Cada herramienta sigue la plantilla (enlace, caso de uso, comando de ejemplo, notas, recomendaciones, cuándo usar/no usar) y documenta adaptador, canal y salidas para mantener reproducibilidad.
 
@@ -10,7 +10,7 @@ Libro de jugadas para auditorías inalámbricas. Cada herramienta sigue la plant
 - **Recomendaciones:** precauciones en entorno real.
 - **Cuándo usar / cuándo no:** límites de aplicación.
 
-## 1. Capturas y mapeo pasivo
+## Capturas y mapeo pasivo
 
 ### Kismet
 - **Enlace:** https://www.kismetwireless.net/
@@ -39,7 +39,7 @@ Libro de jugadas para auditorías inalámbricas. Cada herramienta sigue la plant
 - **Cuándo usarlo:** cuando el objetivo soporta WPA2/3 con PMKID.
 - **Cuándo no:** si el entorno es muy ruidoso y prefieres `airodump`.
 
-## 2. Cracking y fuerza bruta
+## Cracking y fuerza bruta
 
 ### Aircrack-ng
 - **Enlace:** https://github.com/aircrack-ng/aircrack-ng
@@ -59,7 +59,7 @@ Libro de jugadas para auditorías inalámbricas. Cada herramienta sigue la plant
 - **Cuándo usarlo:** redes que requieren GPU o mask attacks.
 - **Cuándo no:** laboratorios sin GPU (usa Aircrack-ng con wordlists ligeros).
 
-## 3. MITM y manipulación activa
+## MITM y manipulación activa
 
 ### Bettercap
 - **Enlace:** https://github.com/bettercap/bettercap
@@ -79,7 +79,7 @@ Libro de jugadas para auditorías inalámbricas. Cada herramienta sigue la plant
 - **Cuándo usarlo:** cuando hay muchas redes y quieres automatizar.
 - **Cuándo no:** si necesitas control fino.
 
-## 4. Análisis y visualización
+## Análisis y visualización
 
 ### Wireshark
 - **Enlace:** https://www.wireshark.org/
@@ -99,7 +99,7 @@ Libro de jugadas para auditorías inalámbricas. Cada herramienta sigue la plant
 - **Cuándo usarlo:** para explicar cobertura a un cliente.
 - **Cuándo no:** si ya tienes mapas generados.
 
-## 5. Flujos y documentación
+## Flujos y documentación
 - Cada captura va a `captures/<fecha>/`, handshakes a `captures/handshakes/` y se registran en `reports/wifi/sessions.md` con adaptador, driver, canal y potencia.
 - Usa `scripts/wifi/session-summary.sh` para generar CSV con `start_time`, `AP`, `clients`, `hit`, `handshake_found`.
 - Mantén `wifi/drivers.md` con notas sobre chips Realtek/Qualcomm y `airmon-ng check kill`.

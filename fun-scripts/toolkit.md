@@ -1,4 +1,4 @@
-# Toolkit - Fun Scripts
+# Toolkit: Fun scripts
 
 Colección de scripts ligeros para decorar terminales, generar artefactos ficticios y añadir algo de humor al laboratorio.
 
@@ -8,7 +8,7 @@ Colección de scripts ligeros para decorar terminales, generar artefactos fictic
 - **Comando de ejemplo:** cómo lanzarlo.
 - **Notas:** dependencias o advertencias clave.
 
-## 1. Scripts disponibles
+## Scripts disponibles
 
 ### `ascii_banner_maker.py`
 - **Descripción:** Genera banners ASCII personalizados para notas o intros rápidas.
@@ -105,7 +105,7 @@ Colección de scripts ligeros para decorar terminales, generar artefactos fictic
 - **Comando de ejemplo:** `python fun-scripts/retro_matrix_printer.py --seconds 5`
 - **Notas:** Para demos y estética.
 
-## 2. Flujos y documentación
+## Flujos y documentación
 - Todos los scripts son independientes y no requieren instalación adicional salvo indicación en el script.
 - Si un script crece o añade dependencias, muévelo a `python/` y documéntalo en su toolkit.
 - Guarda ejemplos de output interesantes en `fun-scripts/examples/` para referencia rápida.

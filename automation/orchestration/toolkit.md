@@ -1,4 +1,4 @@
-# Toolkit - Orquestación
+# Toolkit: Orquestación
 
 Cada herramienta corresponde a un script o playbook que ejecuté para montar el laboratorio. Anoto qué tareas encadené, qué variables usé y qué logs quedaron en `automation/orchestration/logs/`.
 
@@ -10,7 +10,7 @@ Cada herramienta corresponde a un script o playbook que ejecuté para montar el 
 - **Recomendaciones:** cómo organizar los archivos generados.
 - **Cuándo usar / cuándo no:** documenta siempre el estado del lab antes y después de ejecutar.
 
-## 1. Herramientas de orquestación
+## Herramientas de orquestación
 
 ### Ansible
 - **Enlace:** https://www.ansible.com/
@@ -57,7 +57,7 @@ Cada herramienta corresponde a un script o playbook que ejecuté para montar el 
 - **Cuándo usarlo:** Para validación continua de la estructura del repositorio en cada push o PR.
 - **Cuándo no:** Para tareas que requieren acceso a recursos del lab local; usa scripts locales en esos casos.
 
-## 2. Flujos y documentación
+## Flujos y documentación
 - Guarda los logs de cada ejecución en `automation/orchestration/logs/<herramienta>-<fecha>.log`.
 - Antes de ejecutar un playbook en el lab, crea un snapshot del estado actual.
 - Documenta las variables de entorno y el inventario usado para que la ejecución sea reproducible.

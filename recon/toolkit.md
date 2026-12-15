@@ -1,4 +1,4 @@
-# Toolkit - Reconocimiento
+# Toolkit: Reconocimiento
 
 Catálogo estructurado de herramientas pasivas/activas. La plantilla que sigo por herramienta incluye enlace, caso de uso, comando reproducible, notas, recomendaciones y cuándo usar/no usar, para no perder contexto entre sesiones.
 
@@ -10,7 +10,7 @@ Catálogo estructurado de herramientas pasivas/activas. La plantilla que sigo po
 - **Recomendaciones:** consejos basados en experiencias previas.
 - **Cuándo usarlo / cuándo no:** límites del instrumento.
 
-## 1. Descubrimiento de dominios y subdominios
+## Descubrimiento de dominios y subdominios
 
 ### Amass
 - **Enlace:** https://github.com/OWASP/Amass
@@ -39,7 +39,7 @@ Catálogo estructurado de herramientas pasivas/activas. La plantilla que sigo po
 - **Cuándo usarlo:** al cruzar datos privados (Crowdstrike, PassiveTotal).
 - **Cuándo no:** en dominios pequeños donde agrega ruido.
 
-## 2. Validación e infraestructura
+## Validación e infraestructura
 
 ### dnsx
 - **Enlace:** https://github.com/projectdiscovery/dnsx
@@ -86,7 +86,7 @@ Catálogo estructurado de herramientas pasivas/activas. La plantilla que sigo po
 - **Cuándo usarlo:** justo antes de un pentest interno.
 - **Cuándo no:** cuando ya hiciste un `RustScan` y quieres mantener baja la huella.
 
-## 3. Recon activo y API de servicios
+## Recon activo y API de servicios
 
 ### Shodan CLI
 - **Enlace:** https://help.shodan.io/the-shodan-command-line-client
@@ -105,7 +105,7 @@ Catálogo estructurado de herramientas pasivas/activas. La plantilla que sigo po
 - **Cuándo usarlo:** para historial de dominios.
 - **Cuándo no:** en sandbox que no permiten conexión externa.
 
-## 4. Flujos y documentación relacionada
+## Flujos y documentación relacionada
 - `assetfinder + subfinder + dnsx` → `httpx` → `naabu` → `nmap` → `vulscan` (compare con `reports/recon/flow.md`).
 - `theHarvester` + `SpiderFoot` + `Shodan` → `reports/recon/people.md` para campañas de ingeniería.
 - `SecurityTrails` + `amass` → archiva en `recon/history.csv` y actualiza `recon/targets/README.md`.

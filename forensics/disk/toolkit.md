@@ -1,4 +1,4 @@
-# Toolkit - Disco
+# Toolkit: Disco
 
 Lista herramientas que usas para capturar y analizar imágenes de disco; documenta cada comando y los hashes generados.
 
@@ -10,7 +10,7 @@ Lista herramientas que usas para capturar y analizar imágenes de disco; documen
 - **Recomendaciones:** consejos de uso.
 - **Cuándo usar / cuándo no:** límites y contexto.
 
-## 1. Herramientas de captura y análisis de disco
+## Herramientas de captura y análisis de disco
 
 ### ddrescue
 - **Enlace:** https://www.gnu.org/software/ddrescue/

@@ -1,4 +1,4 @@
-# Toolkit - Reporting
+# Toolkit: Reporting
 
 Herramientas que convierten datos crudos en entregables. Para cada una explico qué script ejecuté, qué archivo genera y qué incluí en el reporte.
 
@@ -10,7 +10,7 @@ Herramientas que convierten datos crudos en entregables. Para cada una explico q
 - **Recomendaciones:** cómo organizar y versionar los reportes generados.
 - **Cuándo usar / cuándo no:** adapta el formato al audiencia del reporte.
 
-## 1. Herramientas de reporting
+## Herramientas de reporting
 
 ### Allure
 - **Enlace:** https://qameta.io/allure/
@@ -66,7 +66,7 @@ Herramientas que convierten datos crudos en entregables. Para cada una explico q
 - **Cuándo usarlo:** Para generar reportes estandarizados de forma automática con datos de múltiples fuentes.
 - **Cuándo no:** Para reportes únicos sin patrón repetible; en esos casos es más rápido escribir el Markdown directamente.
 
-## 2. Flujos y documentación
+## Flujos y documentación
 - Guarda cada reporte generado en `automation/reporting/results/<tipo>/<fecha>/` con el nombre del caso.
 - Versiona las plantillas usadas en `automation/reporting/templates/` para reproducibilidad.
 - Documenta qué herramienta generó cada entregable y con qué parámetros en el README del caso.

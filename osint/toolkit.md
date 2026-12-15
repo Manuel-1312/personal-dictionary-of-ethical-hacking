@@ -1,4 +1,4 @@
-# Toolkit - OSINT
+# Toolkit: OSINT
 
 Colección activa de herramientas OSINT para enriquecer inteligencia sobre dominios, personas e infraestructura. Cada entrada sigue una plantilla fija (enlace, caso de uso, comando, notas, recomendaciones, cuándo usar/no usar) y se documenta junto con flujos y límites legales.
 
@@ -10,7 +10,7 @@ Colección activa de herramientas OSINT para enriquecer inteligencia sobre domin
 - **Recomendaciones:** buenas prácticas y respeto legal.
 - **Cuándo usar / cuándo no:** cuándo aporta valor y cuándo evitarla.
 
-## 1. Descubrimiento de dominios, correos y metadatos
+## Descubrimiento de dominios, correos y metadatos
 
 ### theHarvester
 - **Enlace:** https://github.com/laramies/theHarvester
@@ -48,7 +48,7 @@ Colección activa de herramientas OSINT para enriquecer inteligencia sobre domin
 - **Cuándo usarlo:** antes de escanear infraestructura.
 - **Cuándo no:** cuando necesitas solo correos.
 
-## 2. Correlación, visualización y automatización
+## Correlación, visualización y automatización
 
 ### Recon-ng
 - **Enlace:** https://github.com/lanmaster53/recon-ng
@@ -77,7 +77,7 @@ Colección activa de herramientas OSINT para enriquecer inteligencia sobre domin
 - **Cuándo usarlo:** para presentaciones visuales.
 - **Cuándo no:** en flujos 100 % automatizados.
 
-## 3. Infraestructura, certificados y servicios expuestos
+## Infraestructura, certificados y servicios expuestos
 
 ### crt.sh
 - **Enlace:** https://crt.sh/
@@ -124,7 +124,7 @@ Colección activa de herramientas OSINT para enriquecer inteligencia sobre domin
 - **Cuándo usarlo:** cuando analizas un dominio externo.
 - **Cuándo no:** hosts sin TLS.
 
-## 4. Personas y redes sociales
+## Personas y redes sociales
 
 ### LinkedInt (scripts)
 - **Enlace:** https://github.com/tomnomnom/linkedin
@@ -153,7 +153,7 @@ Colección activa de herramientas OSINT para enriquecer inteligencia sobre domin
 - **Cuándo usarlo:** cuando preparas campañas de phishing controlado.
 - **Cuándo no:** si no tienes permiso para contactar personas.
 
-## 5. Flujos y documentación
+## Flujos y documentación
 - Coordina `osint/targets/README.md` con comandos usados y fase de cada herramienta.
 - Todos los outputs van a carpetas fechadas y se enlazan desde `reports/osint/index.md`.
 - Usa `scripts/osint/merge-reports.py` para combinar CSV/JSON en dashboards (`osint/scripts/README.md`).

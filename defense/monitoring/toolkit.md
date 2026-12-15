@@ -1,4 +1,4 @@
-# Toolkit - Monitoring
+# Toolkit: Monitoring
 
 Lista sensores, plataformas y herramientas de observabilidad defensiva. La idea es poder montar una vista razonable del entorno, cazar actividad sospechosa y documentar cómo llegaste a cada hallazgo.
 
@@ -10,7 +10,7 @@ Lista sensores, plataformas y herramientas de observabilidad defensiva. La idea 
 - **Recomendaciones:** consejos de uso.
 - **Cuándo usar / cuándo no:** límites y contexto.
 
-## 1. Sensores y plataformas de monitorización
+## Sensores y plataformas de monitorización
 
 ### Zeek
 - **Enlace:** https://github.com/zeek/zeek
@@ -70,7 +70,7 @@ Lista sensores, plataformas y herramientas de observabilidad defensiva. La idea 
 - **Enlace:** https://arkime.com/
 - **Caso de uso:** Full packet capture y búsqueda de sesiones históricas.
 - **Comando de ejemplo:** panel web / búsqueda de sesiones
-- **Notas útiles:** Muy potente cuando quieres volver sobre tráfico histórico con bastante detalle.
+- **Notas útiles:** Útil cuando quieres volver sobre tráfico histórico con bastante detalle.
 - **Recomendaciones:** Dimensiona el almacenamiento correctamente; indexa solo el tráfico relevante para no saturar.
 - **Cuándo usarlo:** Investigación post-incidente donde necesitas reconstruir sesiones de red completas.
 - **Cuándo no:** Labs con poco almacenamiento; el full packet capture crece rápidamente.

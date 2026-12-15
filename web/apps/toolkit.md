@@ -1,4 +1,4 @@
-# Toolkit - Apps Vulnerables
+# Toolkit: Apps vulnerables
 
 Documenta cada aplicación vulnerable, su stack y qué retos completaste en el laboratorio.
 
@@ -10,7 +10,7 @@ Documenta cada aplicación vulnerable, su stack y qué retos completaste en el l
 - **Recomendaciones:** consejos de uso.
 - **Cuándo usar / cuándo no:** límites y contexto.
 
-## 1. Aplicaciones vulnerables de laboratorio
+## Aplicaciones vulnerables de laboratorio
 
 ### OWASP Juice Shop
 - **Enlace:** https://github.com/juice-shop/juice-shop

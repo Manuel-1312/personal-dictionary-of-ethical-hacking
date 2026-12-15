@@ -1,4 +1,4 @@
-# Toolkit - Python Tools
+# Toolkit: Python tools
 
 Documenta cada script, comando o helper que programas para esta biblioteca y anota qué dependencias necesita.
 
@@ -8,7 +8,7 @@ Documenta cada script, comando o helper que programas para esta biblioteca y ano
 - **Comando de ejemplo:** cómo lanzarlo.
 - **Notas:** dependencias o advertencias clave.
 
-## 1. parsers/
+## parsers/
 
 ### `log_parser.py`
 - **Subcategoría:** `parsers/`
@@ -28,7 +28,7 @@ Documenta cada script, comando o helper que programas para esta biblioteca y ano
 - **Comando de ejemplo:** `python python/parsers/masscan_to_csv.py -i reports/network/masscan.gnmap -o reports/network/masscan.csv`
 - **Notas:** Útil para inventario rápido y reporting.
 
-## 2. web/
+## web/
 
 ### `http_headers_probe.py`
 - **Subcategoría:** `web/`
@@ -48,7 +48,7 @@ Documenta cada script, comando o helper que programas para esta biblioteca y ano
 - **Comando de ejemplo:** `python python/web/web_screenshot_manifest.py -i web/screenshots -o web/screenshots/manifest.csv`
 - **Notas:** Útil para inventario visual ligero.
 
-## 3. forensics/
+## forensics/
 
 ### `hash_manifest.py`
 - **Subcategoría:** `forensics/`
@@ -86,7 +86,7 @@ Documenta cada script, comando o helper que programas para esta biblioteca y ano
 - **Comando de ejemplo:** `python python/forensics/chain_of_custody_builder.py -i reports/evidence-index.csv -o reports/chain-of-custody.md --case "Caso 01"`
 - **Notas:** Bueno para cierre de evidencias y documentación.
 
-## 4. recon/
+## recon/
 
 ### `subdomain_diff.py`
 - **Subcategoría:** `recon/`
@@ -94,7 +94,7 @@ Documenta cada script, comando o helper que programas para esta biblioteca y ano
 - **Comando de ejemplo:** `python python/recon/subdomain_diff.py --old recon/old.txt --new recon/new.txt -o recon/subdomain-diff.md`
 - **Notas:** Muy útil para ver evolución de superficie expuesta.
 
-## 5. reporting/
+## reporting/
 
 ### `nmap_xml_to_markdown.py`
 - **Subcategoría:** `reporting/`
@@ -114,7 +114,7 @@ Documenta cada script, comando o helper que programas para esta biblioteca y ano
 - **Comando de ejemplo:** `python python/reporting/csv_to_markdown_table.py -i reports/network/masscan.csv -o reports/network/masscan.md`
 - **Notas:** Bueno para pasar inventarios a algo legible.
 
-## 6. ad/
+## ad/
 
 ### `ad_notes_builder.py`
 - **Subcategoría:** `ad/`

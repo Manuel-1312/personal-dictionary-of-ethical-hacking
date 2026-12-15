@@ -1,6 +1,6 @@
-# Toolkit - Evaluación de Vulnerabilidades
+# Toolkit: Evaluación de vulnerabilidades
 
-Catálogo de herramientas para validar hallazgos de vulnerabilidades en laboratorios y entornos autorizados. Aquí lo importante no es solo detectar, sino poder justificar por qué confías —o no— en cada resultado.
+Catálogo de herramientas para validar hallazgos de vulnerabilidades en laboratorios y entornos autorizados. Además de detectar, hay que poder justificar por qué confías (o no) en cada resultado.
 
 ## Plantilla base
 - **Enlace:** referencia oficial.
@@ -10,7 +10,7 @@ Catálogo de herramientas para validar hallazgos de vulnerabilidades en laborato
 - **Recomendaciones:** consejos de uso.
 - **Cuándo usar / cuándo no:** límites y contexto.
 
-## 1. Herramientas de evaluación de vulnerabilidades
+## Herramientas de evaluación de vulnerabilidades
 
 ### Nmap + Vulscan
 - **Enlace:** https://github.com/scipag/vulscan

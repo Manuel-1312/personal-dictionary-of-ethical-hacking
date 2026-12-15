@@ -1,4 +1,4 @@
-# Toolkit - Templates
+# Toolkit: Templates
 
 Documenta cada plantilla, qué variables contiene y qué script la usa. Así cualquiera puede levantar un reporte sin tener que adivinar los campos.
 
@@ -10,7 +10,7 @@ Documenta cada plantilla, qué variables contiene y qué script la usa. Así cua
 - **Recomendaciones:** cómo mantener y versionar la plantilla.
 - **Cuándo usar / cuándo no:** adapta la plantilla al formato requerido por el destinatario.
 
-## 1. Plantillas disponibles
+## Plantillas disponibles
 
 ### Markdown + Pandoc
 - **Enlace:** https://pandoc.org/
@@ -57,7 +57,7 @@ Documenta cada plantilla, qué variables contiene y qué script la usa. Así cua
 - **Cuándo usarlo:** Para entregar tablas de hallazgos en formato XLSX cuando el cliente o stakeholder lo requiere.
 - **Cuándo no:** Para reportes narrativos; el formato Markdown + Pandoc es más adecuado y tiene mejor control de versiones.
 
-## 2. Flujos y documentación
+## Flujos y documentación
 - Versiona todas las plantillas en `automation/reporting/templates/` con un `README.md` que describa las variables de cada una.
 - Guarda los reportes generados en `automation/reporting/results/<tipo>/<fecha>/` separados de las plantillas fuente.
 - Documenta qué plantilla se usó para cada entregable en el README del caso correspondiente.

@@ -1,4 +1,4 @@
-# Toolkit - Forense Digital
+# Toolkit: Forense digital
 
 Registro práctico de herramientas de adquisición, análisis y documentación forense. Cada bloque sigue la plantilla estándar (enlace, caso de uso, comando, notas, recomendaciones, cuándo usar/no usar) y cierra con flujos y referencias para mantener la cadena de custodia.
 
@@ -10,7 +10,7 @@ Registro práctico de herramientas de adquisición, análisis y documentación f
 - **Recomendaciones:** buenas prácticas del laboratorio.
 - **Cuándo usar / cuándo no:** límites de la herramienta.
 
-## 1. Adquisición y análisis de disco
+## Adquisición y análisis de disco
 
 ### FTK Imager
 - **Enlace:** https://accessdata.com/product-download/ftk-imager-version-4.3.0
@@ -39,7 +39,7 @@ Registro práctico de herramientas de adquisición, análisis y documentación f
 - **Cuándo usarlo:** cuando no hay alternativa a la captura bit a bit.
 - **Cuándo no:** si estás copiando un disco en uso (usa FTK o Guymager con bloqueo).
 
-## 2. Memoria y artefactos volátiles
+## Memoria y artefactos volátiles
 
 ### Volatility 3
 - **Enlace:** https://github.com/volatilityfoundation/volatility3
@@ -68,7 +68,7 @@ Registro práctico de herramientas de adquisición, análisis y documentación f
 - **Cuándo usarlo:** equipos Windows donde necesitas una referencia rápida.
 - **Cuándo no:** si buscas análisis profundo (usa Volatility/Rekall).
 
-## 3. Línea temporal y correlación
+## Línea temporal y correlación
 
 ### Plaso / log2timeline
 - **Enlace:** https://github.com/log2timeline/plaso
@@ -88,7 +88,7 @@ Registro práctico de herramientas de adquisición, análisis y documentación f
 - **Cuándo usarlo:** investigaciones largas con varios analistas.
 - **Cuándo no:** análisis de emergencia sin tiempo para levantar la plataforma.
 
-## 4. Forense de red y reconstrucción
+## Forense de red y reconstrucción
 
 ### NetworkMiner
 - **Enlace:** https://www.netresec.com/?page=NetworkMiner
@@ -108,7 +108,7 @@ Registro práctico de herramientas de adquisición, análisis y documentación f
 - **Cuándo usarlo:** cuando necesitas reconstruir documentos o multimedia.
 - **Cuándo no:** si la captura es gigante y sólo buscas metadatos (usa Zeek/Arkime).
 
-## 5. Flujos y documentación
+## Flujos y documentación
 - Documenta la cadena de custodia en `forensics/chain-of-custody.txt` y enlaza cada hash con el log de ejecución (FTK, dd, Volatility).
 - Guarda salidas por tipo (`images`, `memory`, `network`) y enlázalas desde `reports/forensics/index.md`.
 - Usa `scripts/forensics/validate-hashes.sh` para verificar integridad al mover archivos.

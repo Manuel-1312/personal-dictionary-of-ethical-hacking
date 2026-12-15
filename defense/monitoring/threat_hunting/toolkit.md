@@ -1,4 +1,4 @@
-# Toolkit - Threat Hunting
+# Toolkit: Threat hunting
 
 Registro de hunts que he ejecutado, con las herramientas, fuentes y conclusiones.
 
@@ -10,7 +10,7 @@ Registro de hunts que he ejecutado, con las herramientas, fuentes y conclusiones
 - **Recomendaciones:** cómo documentar y reproducir el hunt.
 - **Cuándo usar / cuándo no:** en entornos autorizados; documenta cada hunt con hipótesis y conclusión.
 
-## 1. Herramientas de threat hunting
+## Herramientas de threat hunting
 
 ### Velociraptor
 - **Enlace:** https://github.com/Velocidex/velociraptor
@@ -66,7 +66,7 @@ Registro de hunts que he ejecutado, con las herramientas, fuentes y conclusiones
 - **Cuándo usarlo:** Para correlación centralizada de eventos cuando Wazuh está desplegado como SIEM/XDR.
 - **Cuándo no:** Sin afinar las reglas base; generarán demasiado ruido antes de llegar a alertas útiles.
 
-## 2. Flujos y documentación
+## Flujos y documentación
 - Define la hipótesis del hunt antes de ejecutar cualquier query o rule.
 - Guarda resultados en `defense/threat_hunting/results/hunt-<hipotesis>-<fecha>.json`.
 - Anota si el hunt fue positivo, negativo o inconcluso, y qué ajustes harías en la próxima iteración.

@@ -1,4 +1,4 @@
-# Toolkit - Auditorías WiFi
+# Toolkit: Auditorías WiFi
 
 Documenta el flujo completo: escaneo, captura, análisis y mitigación durante una auditoría inalámbrica.
 
@@ -10,7 +10,7 @@ Documenta el flujo completo: escaneo, captura, análisis y mitigación durante u
 - **Recomendaciones:** consejos de uso.
 - **Cuándo usar / cuándo no:** límites y contexto.
 
-## 1. Herramientas de auditoría
+## Herramientas de auditoría
 
 ### airmon-ng
 - **Enlace:** https://www.aircrack-ng.org/

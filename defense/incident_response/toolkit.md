@@ -1,4 +1,4 @@
-# Toolkit - Respuesta a Incidentes
+# Toolkit: Respuesta a incidentes
 
 Documenta cada herramienta, script y recurso usado durante un incidente real o simulado.
 
@@ -10,7 +10,7 @@ Documenta cada herramienta, script y recurso usado durante un incidente real o s
 - **Recomendaciones:** cómo documentar el uso dentro del caso.
 - **Cuándo usar / cuándo no:** en entornos autorizados; enlaza siempre al caso correspondiente.
 
-## 1. Herramientas de respuesta a incidentes
+## Herramientas de respuesta a incidentes
 
 ### The Hive
 - **Enlace:** https://github.com/TheHive-Project/TheHive
@@ -75,7 +75,7 @@ Documenta cada herramienta, script y recurso usado durante un incidente real o s
 - **Cuándo usarlo:** Para estandarizar la respuesta y reducir errores humanos en fases repetitivas.
 - **Cuándo no:** Sin revisar que el script es correcto para el entorno específico del incidente.
 
-## 2. Flujos y documentación
+## Flujos y documentación
 - Abre el caso en The Hive antes de ejecutar cualquier acción; adjunta observables desde el inicio.
 - Guarda evidencias en `defense/incident_response/artifacts/<case-id>/` con hash de verificación.
 - Documenta la cadena de custodia: quién recopiló, cuándo, desde qué sistema y qué herramienta usó.

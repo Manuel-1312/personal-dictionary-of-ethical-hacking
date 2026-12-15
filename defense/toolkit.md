@@ -1,4 +1,4 @@
-# Toolkit - Defensa
+# Toolkit: Defensa
 
 Inventario de sensores, dashboards, agentes y playbooks para entornos defensivos basados en Security Onion + Wazuh + Elastic. Cada herramienta sigue la plantilla estándar (enlace, caso de uso, comando, notas, recomendaciones, cuándo usar/no usar) y se enlaza con flujos de hunting y documentación relacionada.
 
@@ -10,7 +10,7 @@ Inventario de sensores, dashboards, agentes y playbooks para entornos defensivos
 - **Recomendaciones:** buenas prácticas.
 - **Cuándo usar / cuándo no:** límites de cada sensor.
 
-## 1. Sensorización y recolección
+## Sensorización y recolección
 
 ### Zeek
 - **Enlace:** https://github.com/zeek/zeek
@@ -57,7 +57,7 @@ Inventario de sensores, dashboards, agentes y playbooks para entornos defensivos
 - **Cuándo usarlo:** siempre que necesites correlacionar logs con visualizaciones.
 - **Cuándo no:** si el stack se vuelve demasiado pesado (usa Loki o Splunk ligero).
 
-## 2. Hunting y respuesta remota
+## Hunting y respuesta remota
 
 ### Velociraptor
 - **Enlace:** https://github.com/Velocidex/velociraptor
@@ -104,7 +104,7 @@ Inventario de sensores, dashboards, agentes y playbooks para entornos defensivos
 - **Cuándo usarlo:** cuando buscas detección de beacons.
 - **Cuándo no:** en redes sin Netflow.
 
-## 3. Flujos y documentación relacionada
+## Flujos y documentación relacionada
 - Flujo típico: Zeek y Suricata alimentan Elastic, Grafana y Arkime; Velociraptor complementa con endpoints y GRR/RITA respalda piezas específicas.
 - Guarda dashboards versionados en `defense/dashboards/` y alertas/falsos positivos en `reports/defense/alerts/`.
 - Documenta cada playbook en `defense/playbooks/` y enlázalo con el caso correspondiente en The Hive (`defense/thehive/cases/`).

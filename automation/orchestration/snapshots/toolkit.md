@@ -1,4 +1,4 @@
-# Toolkit - Snapshots
+# Toolkit: Snapshots
 
 Referencia rápida de cómo creo snapshots para cada laboratorio: herramienta, comando y qué guardo en `snapshots/`.
 
@@ -10,7 +10,7 @@ Referencia rápida de cómo creo snapshots para cada laboratorio: herramienta, c
 - **Recomendaciones:** convención de nombres y gestión de almacenamiento.
 - **Cuándo usar / cuándo no:** siempre antes de cambios significativos en el lab; limpia snapshots antiguos regularmente.
 
-## 1. Herramientas de snapshots
+## Herramientas de snapshots
 
 ### VirtualBox
 - **Enlace:** https://www.virtualbox.org/
@@ -57,7 +57,7 @@ Referencia rápida de cómo creo snapshots para cada laboratorio: herramienta, c
 - **Cuándo usarlo:** Para crear imágenes base del laboratorio que necesitan ser reproducibles desde cero.
 - **Cuándo no:** Para snapshots de estado intermedio; Packer es para construir imágenes base, no para preservar estados.
 
-## 2. Flujos y documentación
+## Flujos y documentación
 - Crea un snapshot antes de cada fase del laboratorio con nombre `YYYYMMDD-pre-<fase>`.
 - Documenta en `snapshots/notes.md` el propósito de cada snapshot y cómo revertir.
 - Limpia snapshots antiguos regularmente para no degradar el rendimiento del hypervisor.

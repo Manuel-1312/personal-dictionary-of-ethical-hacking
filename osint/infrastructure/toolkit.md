@@ -1,4 +1,4 @@
-# Toolkit - Infraestructura
+# Toolkit: Infraestructura
 
 Herramientas para mapear infraestructura pública; añaden detalles sobre IPs, DNS y certificados.
 
@@ -10,7 +10,7 @@ Herramientas para mapear infraestructura pública; añaden detalles sobre IPs, D
 - **Recomendaciones:** cómo organizar y exportar los datos.
 - **Cuándo usar / cuándo no:** solo fuentes públicas; documenta cada consulta con fecha.
 
-## 1. Herramientas de infraestructura pública
+## Herramientas de infraestructura pública
 
 ### Shodan CLI
 - **Enlace:** https://help.shodan.io/the-shodan-command-line-client
@@ -66,7 +66,7 @@ Herramientas para mapear infraestructura pública; añaden detalles sobre IPs, D
 - **Cuándo usarlo:** Para obtener una vista gráfica rápida de la estructura DNS de un dominio.
 - **Cuándo no:** Como única fuente DNS; complementa con SecurityTrails y crt.sh para mayor profundidad.
 
-## 2. Flujos y documentación
+## Flujos y documentación
 - Guarda cada resultado en `osint/infrastructure/results/<herramienta>-<fecha>/` con la query usada.
 - Cruza IPs de Shodan/Censys con historial de SecurityTrails/PassiveTotal para validar hallazgos.
 - Documenta dependencias externas (CDN, proveedores MX) detectadas en los mapas de zona.
