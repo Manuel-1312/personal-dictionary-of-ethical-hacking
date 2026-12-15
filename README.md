@@ -24,11 +24,11 @@ Notas de estudio, scripts y documentación para aprender hacking ético. Todo es
 | Área | Contenido |
 | --- | --- |
 | **Diccionario de conceptos** | Definiciones con ejemplos prácticos para cada área de seguridad |
-| **+25 scripts Python** | Parsers, forensics, IOCs y reporting, listos para usar con pocas dependencias |
+| **17 scripts Python** | Parsers, forensics, IOCs y reporting, listos para usar con pocas dependencias |
 | **+44 scripts PowerShell** | Inventario, red, sistema y reporting para Windows, sin dependencias externas |
 | **App de escritorio** | Launcher con GUI (Tkinter) para ejecutar scripts desde una interfaz visual |
 | **Cheat sheets** | Versión rápida y extendida, con comandos organizados por categoría |
-| **CI/CD** | MarkdownLint y verificación de enlaces en cada push y PR |
+| **CI/CD** | Verificación de enlaces en cada push y PR (bloquea); MarkdownLint solo informa |
 
 ---
 
@@ -182,7 +182,7 @@ pwsh -File app/build_exe.ps1
 - Aísla el laboratorio: snapshots, redes privadas y nada conectado al entorno real.
 - Registra comandos, resultados y hallazgos en cada sesión.
 - Trabaja solo sobre activos autorizados. Nunca reutilices exploits fuera del laboratorio.
-- Todos los merges pasan por CI (MarkdownLint + link check) antes de llegar a `main`.
+- Todo push y PR a `main` pasa por CI: la verificación de enlaces bloquea, MarkdownLint solo informa.
 - Al añadir recursos, cita la fuente original y menciona el uso educativo.
 
 ---
