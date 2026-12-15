@@ -1,7 +1,7 @@
-# Catálogo de la Biblioteca Ética
+# Catálogo de la biblioteca
 
-Este catálogo repasa cada sección del repositorio, qué contiene y cómo se puede profundizar.
-Está pensado como **índice viviente**: conforme añadas herramientas o readmes puedes actualizarlo.
+Qué contiene cada sección del repositorio y hacia dónde podría crecer.
+Se actualiza cuando se añaden herramientas o READMEs.
 
 > [!NOTE]
 > `exploitation/` ya no es una categoría marginal; ahora actúa como puente entre descubrimiento,
@@ -29,4 +29,3 @@ Está pensado como **índice viviente**: conforme añadas herramientas o readmes
 
 > [!TIP]
 > Mantén este catálogo actualizado cada vez que añadas una nueva herramienta o carpeta al repositorio.
-> Un índice vivo es la mejor brújula para cualquier proyecto.

@@ -1,14 +1,18 @@
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white)](python/)
-[![PowerShell](https://img.shields.io/badge/PowerShell-5.1+-5391FE?logo=powershell&logoColor=white)](powershell/)
-[![Quality Checks](https://img.shields.io/badge/CI-MarkdownLint%20%2B%20Links-informational)](/.github/workflows/face3-quality.yml)
-[![Code of Conduct](https://img.shields.io/badge/Code%20of%20Conduct-Active-green)](CODE_OF_CONDUCT.md)
+```
+PDEH(7)                   Manuel-1312 field notes                    PDEH(7)
 
-# Personal Dictionary of Ethical Hacking
+pdeh - diccionario personal de hacking ético: notas de estudio, scripts y cheat sheets
+```
+
+[![License](https://img.shields.io/badge/license-MIT-30363D?style=flat-square&labelColor=0D1117)](LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/Manuel-1312/personal-dictionary-of-ethical-hacking/face3-quality.yml?branch=main&style=flat-square&labelColor=0D1117&color=30363D&label=CI)](.github/workflows/face3-quality.yml)
+[![Python](https://img.shields.io/badge/python-3.9%2B-1F6FEB?style=flat-square&labelColor=0D1117)](python/)
+
+# Personal dictionary of ethical hacking
 
 > **Autor:** Manuel Sánchez Brito · [LinkedIn](https://www.linkedin.com/in/manuel-sanchez-brito)
 
-Biblioteca curada de herramientas, scripts y documentación para aprender hacking ético de forma responsable. Todo está pensado para usarse exclusivamente en entornos controlados y con autorización explícita.
+Notas de estudio, scripts y documentación para aprender hacking ético. Todo está pensado para entornos controlados y con autorización explícita.
 
 > [!WARNING]
 > Material exclusivamente educativo. Úsalo solo en entornos autorizados y controlados; el uso indebido de estas herramientas puede tener consecuencias legales.
@@ -175,22 +179,24 @@ pwsh -File app/build_exe.ps1
 
 ## Buenas prácticas
 
-1. **Aislamiento:** usa snapshots, redes privadas y desconecta del entorno real.
-2. **Documentación:** registra comandos, resultados y hallazgos en cada sesión.
-3. **Ética:** trabaja solo sobre activos autorizados. Nunca reutilices exploits fuera del laboratorio.
-4. **Calidad:** todos los merges pasan por CI (MarkdownLint + link check) antes de llegar a `main`.
-5. **Compartir:** cita fuentes originales y menciona el uso educativo al añadir recursos.
+- Aísla el laboratorio: snapshots, redes privadas y nada conectado al entorno real.
+- Registra comandos, resultados y hallazgos en cada sesión.
+- Trabaja solo sobre activos autorizados. Nunca reutilices exploits fuera del laboratorio.
+- Todos los merges pasan por CI (MarkdownLint + link check) antes de llegar a `main`.
+- Al añadir recursos, cita la fuente original y menciona el uso educativo.
 
 ---
 
 ## Contribuir
 
-¿Quieres aportar una herramienta, tutorial o plantilla? Lee la [guía de contribución](CONTRIBUTING.md), respeta el [Código de Conducta](CODE_OF_CONDUCT.md) y usa las plantillas de [issues](.github/ISSUE_TEMPLATE/) y [pull requests](PULL_REQUEST_TEMPLATE.md).
+Para aportar una herramienta, tutorial o plantilla, lee la [guía de contribución](CONTRIBUTING.md), respeta el [Código de Conducta](CODE_OF_CONDUCT.md) y usa las plantillas de [issues](.github/ISSUE_TEMPLATE/) y [pull requests](PULL_REQUEST_TEMPLATE.md).
 
 ## Seguridad
 
-¿Detectaste un fallo? Consulta [SECURITY.md](SECURITY.md) para reportar vulnerabilidades de forma responsable.
+Los fallos de seguridad se reportan como indica [SECURITY.md](SECURITY.md).
 
 ## Licencia
 
-Este proyecto se distribuye bajo licencia [MIT](LICENSE). Úsalo con responsabilidad.
+[MIT](LICENSE).
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · MIT</sub>

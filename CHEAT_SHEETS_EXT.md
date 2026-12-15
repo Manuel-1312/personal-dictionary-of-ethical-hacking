@@ -1,12 +1,11 @@
-# Cheat Sheets Extensas — Biblioteca Ética
+# Cheat sheets extensas
 
-Esta guía extendida es la libreta que me llevo a cada sesión.
-Respirala como un bloc con pestañas: cada bloque tiene comandos probados, técnicas con contexto,
-recomendaciones personales y enlaces que consulto a menudo.
+Guía extendida: la libreta que me llevo a cada sesión. Cada bloque tiene comandos probados,
+técnicas con contexto, recomendaciones personales y enlaces que consulto a menudo.
 
 ---
 
-## WiFi (Notas del campo)
+## WiFi (notas de campo)
 
 ### Comandos esenciales
 
@@ -67,7 +66,7 @@ recomendaciones personales y enlaces que consulto a menudo.
 
 ---
 
-## Defensa & Monitorización
+## Defensa y monitorización
 
 ### Comandos clave
 
@@ -97,7 +96,7 @@ recomendaciones personales y enlaces que consulto a menudo.
 
 ---
 
-## Network Scan & Vulnerability Assessment
+## Network scan y vulnerability assessment
 
 ### Comandos frecuentes
 
@@ -129,7 +128,7 @@ recomendaciones personales y enlaces que consulto a menudo.
 
 ---
 
-## Reconocimiento & OSINT
+## Reconocimiento y OSINT
 
 ### Comandos por tipo
 
@@ -186,7 +185,7 @@ recomendaciones personales y enlaces que consulto a menudo.
 
 ---
 
-## Python Tools y scripts propios
+## Python tools y scripts propios
 
 - `python python/log_parser.py --input defense/monitoring/logs/zeek.log --output automation/reporting/results/zeek-summary.csv`
  → parsea logs Zeek/Suricata y genera CSV/markdown con IPs/puertos.
@@ -209,7 +208,7 @@ recomendaciones personales y enlaces que consulto a menudo.
 
 ---
 
-## Automatización & Reportes
+## Automatización y reportes
 
 ### Comandos útiles
 
@@ -268,7 +267,7 @@ recomendaciones personales y enlaces que consulto a menudo.
 
 ---
 
-## OSINT & Forense
+## OSINT y forense
 
 ### Comandos básicos
 
@@ -294,7 +293,7 @@ recomendaciones personales y enlaces que consulto a menudo.
 
 ---
 
-## Fun Scripts y creatividad de laboratorio
+## Fun scripts y creatividad de laboratorio
 
 ### Ideas de uso
 
@@ -313,7 +312,7 @@ recomendaciones personales y enlaces que consulto a menudo.
 
 ---
 
-## Recursos premium y plantillas
+## Recursos y plantillas
 
 - WiFi: `wifi/notas/` (tabla antena/driver/observaciones) y script `scripts/wifi/start-monitor.sh`.
 - Web: macros en `web/proxies/macros.md` y el `web/apps/scoreboard.md` con retos completados.
@@ -323,6 +322,3 @@ recomendaciones personales y enlaces que consulto a menudo.
 - Automatización: `automation/reporting/templates/usage.md` y log `automation/orchestration/logs/ci-checks.csv`.
 - Forense: `forensics/chain-of-custody.md` por caso y `forensics/notes.md` con versiones de herramientas.
 
----
-
-> *Esta guía crece con cada sesión. Contribuye tus notas, comandos y enlaces favoritos para mantenerla viva.*

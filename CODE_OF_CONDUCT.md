@@ -1,4 +1,4 @@
-# Código de Conducta
+# Código de conducta
 
 **Autor:** Manuel Sánchez Brito
 

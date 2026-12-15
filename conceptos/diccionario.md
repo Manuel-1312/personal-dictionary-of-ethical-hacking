@@ -1,4 +1,4 @@
-# Diccionario de Conceptos
+# Diccionario de conceptos
 
 Tu referencia rápida de ciberseguridad ofensiva y defensiva.
 Cada término incluye su definición concreta, una intuición práctica y un ejemplo breve cuando aplica. Consúltalo antes de escribir un informe, preparar un script o explorar un nuevo vector.
@@ -120,7 +120,7 @@ Cada término incluye su definición concreta, una intuición práctica y un eje
 
 ---
 
-## Defensa y Blue Team
+## Defensa y blue team
 
 | Término | Definición | Cómo ayuda |
 | --- | --- | --- |
@@ -148,7 +148,7 @@ Cada término incluye su definición concreta, una intuición práctica y un eje
 
 ---
 
-## Explotación y Post-explotación
+## Explotación y post-explotación
 
 | Término | Definición | Contexto de laboratorio |
 | --- | --- | --- |
@@ -172,7 +172,7 @@ Cada término incluye su definición concreta, una intuición práctica y un eje
 
 ---
 
-## Forense Digital
+## Forense digital
 
 | Término | Definición | Punto clave |
 | --- | --- | --- |
@@ -264,7 +264,7 @@ Cada término incluye su definición concreta, una intuición práctica y un eje
 
 ---
 
-## Cloud Security
+## Cloud security
 
 | Término | Definición | Riesgo / Técnica |
 | --- | --- | --- |
@@ -284,7 +284,7 @@ Cada término incluye su definición concreta, una intuición práctica y un eje
 
 ---
 
-## Seguridad Móvil
+## Seguridad móvil
 
 | Término | Definición | Vector de ataque / Análisis |
 | --- | --- | --- |
@@ -301,7 +301,7 @@ Cada término incluye su definición concreta, una intuición práctica y un eje
 
 ---
 
-## Malware y Análisis de Amenazas
+## Malware y análisis de amenazas
 
 | Término | Definición | Análisis / Detección |
 | --- | --- | --- |
@@ -323,7 +323,7 @@ Cada término incluye su definición concreta, una intuición práctica y un eje
 
 ---
 
-## Herramientas Esenciales
+## Herramientas esenciales
 
 | Herramienta | Categoría | Uso principal |
 | --- | --- | --- |
@@ -351,7 +351,7 @@ Cada término incluye su definición concreta, una intuición práctica y un eje
 
 ---
 
-## Tips Extra
+## Tips extra
 
 > [!TIP]
 > Mantén este diccionario actualizado: cada nuevo término que aprendas es una pieza más en tu arsenal de conocimiento.

@@ -1,4 +1,4 @@
-# Cheat Sheets — Referencia Rápida
+# Cheat sheets: referencia rápida
 
 Comandos esenciales, técnicas probadas y recomendaciones operativas para cada área del repositorio.
 Usa esta hoja como tu referencia de bolsillo antes de abrir cualquier carpeta.
@@ -33,7 +33,7 @@ Usa esta hoja como tu referencia de bolsillo antes de abrir cualquier carpeta.
 
 ---
 
-## Defensa & Monitoring
+## Defensa y monitoring
 
 - `so-import-pcap -f security-onion.pcap` → inyectar tráfico sintético en Security Onion.
 - `wazuh-control -a` → sincronizar agentes después de añadir logs.
@@ -47,7 +47,7 @@ Usa esta hoja como tu referencia de bolsillo antes de abrir cualquier carpeta.
 
 ---
 
-## Network Scan & Vulnerability Assessment
+## Network scan y vulnerability assessment
 
 - `arp-scan -l 10.0.0.0/24` → discovery antes del escaneo de puertos.
 - `nmap -T3 -sC -sV -oA reports/network/nmap-full 10.0.0.0/24` → escaneo completo con scripts.
@@ -76,7 +76,7 @@ Usa esta hoja como tu referencia de bolsillo antes de abrir cualquier carpeta.
 
 ---
 
-## Automatización & Reporting
+## Automatización y reporting
 
 - `ansible-playbook -i automation/orchestration/inventory lab.yml --tags web` → despliegues.
 - `python automation/reporting/scripts/render.py --template automation/reporting/templates/standard.md` → generación de PDF.
@@ -111,7 +111,7 @@ Usa esta hoja como tu referencia de bolsillo antes de abrir cualquier carpeta.
 
 ---
 
-## Exploitation (Lab)
+## Exploitation (lab)
 
 - `msfconsole -q` → abrir workspace limpio para validar hallazgos en un entorno controlado.
 - `searchsploit --nmap reports/network/nmap-full.xml` → relacionar banners/versiones con referencias públicas.
@@ -129,7 +129,7 @@ Usa esta hoja como tu referencia de bolsillo antes de abrir cualquier carpeta.
 
 ---
 
-## Fun Scripts
+## Fun scripts
 
 - `python fun-scripts/ascii_banner_maker.py --text "LAB 01"` → banner rápido para notas o demos.
 - `python fun-scripts/random_codenames.py --count 5` → nombres de operación aleatorios.
@@ -144,7 +144,7 @@ Usa esta hoja como tu referencia de bolsillo antes de abrir cualquier carpeta.
 
 ---
 
-## OSINT & Forense
+## OSINT y forense
 
 - `shodan search org:"Example Inc" --fields ip_str,org,port` → inventario de hosts públicos.
 - `curl "https://crt.sh/?q=%25example.com"` + guarda el PDF para detectar rotaciones TLS.
@@ -157,6 +157,3 @@ Usa esta hoja como tu referencia de bolsillo antes de abrir cualquier carpeta.
 > [!NOTE]
 > **Recomendación:** guarda los artefactos (`outputs/osint/`, `reports/forensics/`) y enlázalos desde los casos.
 
----
-
-> *Última actualización automática. Contribuye nuevos comandos y técnicas en cada carpeta del repositorio.*

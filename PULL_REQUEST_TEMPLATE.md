@@ -1,8 +1,8 @@
-# Pull Request
+# Pull request
 
 ---
 
-## ¿Qué se está cambiando?
+## Qué cambia
 
 - [ ] Documentación (`README`, `toolkit`, `CHEAT_SHEETS`)
 - [ ] Código o scripts (`python`, `powershell`, `app`, etc.)

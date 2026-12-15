@@ -1,6 +1,6 @@
-# Comunidad y Difusión
+# Comunidad y difusión
 
-*Face 4 — Compartir lo construido y mantener al día a quien usa el repositorio.*
+*Face 4: compartir lo construido y mantener al día a quien usa el repositorio.*
 
 ---
 
@@ -17,9 +17,3 @@
  y mantén un tablero simple (puede ser un Markdown con `TODO` o `Kanban` style).
 6. **Práctica ética.** Cuando compartas avances en público, recuerda incluir el mensaje de `Uso ético` del README
  y que solo se presentan laboratorios autorizados.
-
----
-
-> [!TIP]
-> Si quieres extender la difusión, dime qué canales (Twitter, Discord, blog) usas
-> y te ayudo a preparar el texto, el calendario y los assets necesarios.

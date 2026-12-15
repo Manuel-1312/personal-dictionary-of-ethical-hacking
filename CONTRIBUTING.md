@@ -1,9 +1,6 @@
-# Guía de Contribución
+# Guía de contribución
 
-Gracias por interesarte en hacer crecer esta biblioteca ética.
-
-> [!NOTE]
-> Antes de empezar, lee este documento completo para entender cómo mantener la calidad y coherencia del proyecto.
+Cómo proponer cambios sin romper la estructura ni el tono del repositorio.
 
 ---
 
@@ -81,7 +78,3 @@ Gracias por interesarte en hacer crecer esta biblioteca ética.
 - Si el cambio afecta varias carpetas (por ejemplo, modificaciones en `app/` o en la estructura), explica el impacto en el PR.
 - Cita el issue relacionado y enlaza recursos (CVE, docs oficiales, guías OWASP) que respalden tu aporte.
 - Sé claro, conciso y respetuoso en las discusiones.
-
----
-
-Gracias por mantener este proyecto ético y bien organizado

@@ -81,9 +81,3 @@ Las versiones se organizan por *Faces* (fases) del proyecto.
 - `CHEAT_SHEETS.md` con comandos por categoría.
 - `CATALOG.md` como índice del proyecto.
 - Toolkits (`toolkit.md`) en cada carpeta.
-
----
-
-> [!TIP]
-> Cada vez que hagas un cambio relevante, documéntalo aquí antes de hacer merge.
-> Un changelog bien mantenido es la memoria del proyecto.
